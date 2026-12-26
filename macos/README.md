@@ -1,6 +1,6 @@
 # Tonewire for macOS
 
-**There is no app yet.** This page describes the plan. The code will live in its own project, `tonewire-macos`. So far it holds `TonewireCore` (packets, announcements, several streams on one timeline) and the receiving half of `TonewireNet`: finding streams and receiving them. It cannot send or play anything yet, and it has only been tested inside one computer.
+**There is no app yet.** This page describes the plan. The code will live in its own project, `tonewire-macos`. So far it holds `TonewireCore` (packets, announcements, several streams on one timeline) and `TonewireNet`: finding, receiving and sending streams. It sends class F only, it cannot play anything yet, and it has only been tested inside one computer.
 
 A small app with a sound card on the network, for every audio program on the Mac.
 
