@@ -1,6 +1,6 @@
 # Tonwire, draft 0.1
 
-26 December 2026. **Draft: every rule may still change.**
+26 December 2026. **Draft: every rule may still change.** Copyright 2026 The Tonwire authors, licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 
 MUST, SHOULD and MAY are used as in RFC 2119. Each rule says why it exists. *(untested)* means this project has not yet tried it on real devices. *(secondary)* means it was taken from public guides, not from the text of AES67 itself.
 
