@@ -21,6 +21,8 @@ It does not implement or describe Dante's native protocol.
 
 Class F exists because many small setups have no network clock, and because listening and recording do not need one. A product MUST tell the user which class it is using.
 
+Class F follows [IPMX](https://ipmx.io) wherever IPMX already has an answer. IPMX itself warns that AES67 receivers may reject such a stream or drift against it, so class F is not a way into Dante or AES67 equipment.
+
 ## 2. Audio
 
 | Rule | Why |
@@ -88,12 +90,13 @@ t=0 0
 m=audio 5004 RTP/AVP 98
 a=rtpmap:98 L24/48000/2
 a=ptime:1
-a=ts-refclk:local
+a=ts-refclk:localmac=00-00-5E-00-53-01
 a=mediaclk:sender
 a=recvonly
 ```
 
-- This example is class F. A class S talker MUST write `a=ts-refclk:ptp=IEEE1588-2008:<grandmaster>:<domain>` and `a=mediaclk:direct=<offset>`.
+- This example is class F. A class F talker SHOULD write `ts-refclk:localmac` with the hardware address of its network port, as VSF TR-10-1 (IPMX) requires. It MAY write `ts-refclk:local` (RFC 7273) if it does not want to publish that address. *(untested: whether older AES67 devices accept `localmac`)*
+- A class S talker MUST write `a=ts-refclk:ptp=IEEE1588-2008:<grandmaster>:<domain>` and `a=mediaclk:direct=<offset>`.
 - A talker MUST NOT name a clock it does not follow.
 - Listeners MUST accept any offset and MUST NOT reject a description because `ptime`, `ts-refclk`, `mediaclk` or `recvonly` is missing.
 - The name and the session number (first number after `o=-`) MUST stay the same after a restart, so that a device can find a stored stream again. The second number MUST increase with every change, also across restarts.
@@ -117,7 +120,7 @@ AES67 uses SIP for unicast streams. This profile does not use SIP.
 
 - Listeners MUST be able to buffer at least 3 ms and SHOULD be able to buffer 20 ms. *(secondary)* The current delay MUST be visible and SHOULD be adjustable.
 - Talkers MUST keep the variation of their sending times below 17 ms and SHOULD keep it below 1 ms. *(secondary)* On a busy computer this is the hardest rule in this document. Measure it while other audio software is running.
-- RTCP MAY be sent. Listeners MUST work without it.
+- Class F talkers SHOULD send RTCP sender reports about every 10 ms to the next higher port, as VSF TR-10-1 (IPMX) requires. Class S talkers MAY. Listeners MUST work without them, because AES67 devices usually send none.
 
 ## 7. Clocks
 
@@ -166,4 +169,5 @@ Version 1.0 needs two independent implementations that pass every case in [tests
 - [RFC 2974](https://www.rfc-editor.org/rfc/rfc2974.html) SAP, [RFC 3190](https://www.rfc-editor.org/rfc/rfc3190.html) L24, [RFC 3550](https://www.rfc-editor.org/rfc/rfc3550.html) RTP, [RFC 3551](https://www.rfc-editor.org/rfc/rfc3551.html) payload types, [RFC 7273](https://www.rfc-editor.org/rfc/rfc7273.html) clocks in SDP, [RFC 8866](https://www.rfc-editor.org/rfc/rfc8866.html) SDP
 - [AES67 Practical Guide](https://ravenna-network.com/wp-content/uploads/2020/02/AES67-Practical-Guide-1.pdf)
 - [Audinate: ST 2110-30 and AES67, January 2026](https://www.getdante.com/resources/catalog/dante-support-for-st-2110-30-aes67-whats-new-and-whats-supported-2026) and [Dante Controller: RTP Config](https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/rtp_config_tab.htm)
+- [VSF TR-10-1](https://static.vsf.tv/download/technical_recommendations/VSF_TR-10-1_2024-02-23.pdf), system timing in IPMX, with and without a network clock
 - [IPMX PCM profile](https://ipmx.io/technical-information/IPMX-PCM-Digital-Audio-Profile-Requirements/current), the closest relative of this document

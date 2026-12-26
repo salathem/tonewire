@@ -2,6 +2,8 @@
 
 Draft list. The test tool does not exist yet. Until then the cases can be run by hand.
 
+Use independent tools where they exist: [SDPoker](https://github.com/AMWA-TV/sdpoker) for stream descriptions and [rtp-monitor](https://github.com/holoplot/rtp-monitor) as a second opinion on packets and losses.
+
 | Nr | Case | Expected |
 |---|---|---|
 | **Finding** | | |

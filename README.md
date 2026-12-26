@@ -1,6 +1,6 @@
 # Tonwire
 
-Clear, tested rules for live audio over a normal network, built on AES67.
+Clear, testable rules for live audio over a normal network, built on AES67.
 
 It is **not a new audio format**. AES67 already describes how audio travels, and many consoles and interfaces speak it. Tonwire covers what AES67 leaves open: finding streams, reading faulty announcements, telling the user what is wrong, phones on stage, and protecting ears.
 
@@ -17,6 +17,14 @@ It is **not a new audio format**. AES67 already describes how audio travels, and
 ## Do we need this?
 
 Fair question. [IPMX](https://ipmx.io) is a larger, certified framework for professional AV and builds on the same audio format. If you make broadcast equipment, start there. Tonwire is meant for bands, event crews, small studios and the people who write software for them: short enough to read in one evening, with test cases anyone can run.
+
+## Related work
+
+You may not need anything new. These free projects already exist (December 2026, not tested by us):
+
+- **Sound card for AES67 on the Mac:** [aes67eleven](https://github.com/Gemini2350/aes67eleven), [AES67 macOS Audio Driver](https://github.com/soundsofthesir/AES67_macos_Driver)
+- **Checking stream descriptions:** [SDPoker](https://github.com/AMWA-TV/sdpoker)
+- **Watching streams:** [rtp-monitor](https://github.com/holoplot/rtp-monitor)
 
 ## Trademarks
 
