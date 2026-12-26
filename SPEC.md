@@ -159,6 +159,7 @@ AES67 has no encryption and no authentication. Anyone on the network can listen,
 4. Which packet format do phones use, and can it be plain RTP?
 5. AES67-2023 extended the multicast range. To which limits?
 6. Which rules repeat or contradict the text of AES67? The authors have not read the standard itself yet, only public guides. This must happen before version 1.0.
+7. A talker can take its timing from the RTP timestamps of a stream that is itself locked to PTP, without speaking PTP. Its timestamps are then late by the network delay. Is that good enough for consoles, and is it class S?
 
 ## 12. Version 1.0
 
