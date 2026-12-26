@@ -9,7 +9,7 @@ It is **not a new audio format**. AES67 already describes how audio travels, and
 | Folder | Content | State |
 |---|---|---|
 | [spec](spec/SPEC.md) | The rules, the [tests](spec/tests/README.md) and [examples](spec/examples) | Draft 0.1 |
-| [macos](macos/README.md) | Small app with a sound card driver for the Mac | Planned, no code yet |
+| [macos](macos/README.md) | Small app with a sound card driver for the Mac | In development. The parts below the app exist, the app and the driver do not |
 | [windows](windows/README.md) | Small app with an ASIO driver for Windows | Planned, no code yet |
 | [docs](docs/architecture.md) | How the parts fit together | Draft |
 
