@@ -1,6 +1,6 @@
 # Tonewire for macOS
 
-**There is no code here yet.** This page describes the plan.
+**There is no app yet.** This page describes the plan. The code will live in its own project, `tonewire-macos`. So far it holds the first parts of `TonewireCore`: packets, announcements and receiving a single stream.
 
 A small app with a sound card on the network, for every audio program on the Mac.
 
