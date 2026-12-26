@@ -1,0 +1,26 @@
+# Tonwire for macOS
+
+**There is no code here yet.** This page describes the plan.
+
+A small app with a sound card on the network, for every audio program on the Mac.
+
+## Planned layout
+
+| Folder | Content |
+|---|---|
+| `Sources/TonwireCore` | Packets, announcements, clock estimation. Swift, no Apple frameworks |
+| `Sources/TonwireNet` | Sockets: receive, send, find |
+| `Sources/TonwireAudio` | Buffers and resampling between network and sound card |
+| `Driver` | The sound card (AudioServerPlugIn, C) |
+| `App` | The window (SwiftUI) |
+| `Installer` | Signed and notarized package |
+| `Tests` | One test per case in [the test list](../spec/tests/README.md) that a computer can check |
+
+## Where the code comes from
+
+Most of it exists in a private app by the same author, where it receives and sends streams today. It will move here step by step: translated to English, checked for private data, and with its tests.
+
+## Good to know
+
+- A driver like this is not allowed in the Mac App Store. It will be a signed and notarized download from this project only.
+- Free alternatives exist today: [aes67eleven](https://github.com/Gemini2350/aes67eleven) and [AES67 macOS Audio Driver](https://github.com/soundsofthesir/AES67_macos_Driver).

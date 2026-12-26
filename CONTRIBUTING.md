@@ -8,4 +8,6 @@ Please sign off every commit (`git commit -s`). By doing so you state, under the
 
 Do not contribute anything taken from inside closed software. Public standards, public manuals and what can be measured on the network are fine.
 
+**Code** goes into `macos` or `windows`. Names and comments are in English. Every change comes with a test. Code under a copyleft license (GPL, AGPL) cannot be accepted into these folders, because everything here is Apache 2.0.
+
 Published versions are never changed. Corrections go into the next version.

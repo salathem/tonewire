@@ -6,13 +6,14 @@ It is **not a new audio format**. AES67 already describes how audio travels, and
 
 **Status: draft 0.1.** Nothing is final and no product can claim conformance.
 
-| Path | Content |
-|---|---|
-| [SPEC.md](SPEC.md) | The rules, each with its reason |
-| [tests](tests/README.md) | What a product has to pass |
-| [examples](examples) | Stream descriptions to copy |
-| [IMPLEMENTATIONS.md](IMPLEMENTATIONS.md) | Who implements it, and what was tested |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | How to report, propose and change |
+| Folder | Content | State |
+|---|---|---|
+| [spec](spec/SPEC.md) | The rules, the [tests](spec/tests/README.md) and [examples](spec/examples) | Draft 0.1 |
+| [macos](macos/README.md) | Small app with a sound card driver for the Mac | Planned, no code yet |
+| [windows](windows/README.md) | Small app with an ASIO driver for Windows | Planned, no code yet |
+| [docs](docs/architecture.md) | How the parts fit together | Draft |
+
+[Who implements it and what was tested](IMPLEMENTATIONS.md) · [How to contribute](CONTRIBUTING.md) · [Changes](CHANGELOG.md)
 
 ## Do we need this?
 

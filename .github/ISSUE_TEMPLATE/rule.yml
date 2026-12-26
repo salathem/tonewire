@@ -1,0 +1,14 @@
+name: Rule
+description: A rule is wrong, unclear or missing.
+labels: [spec]
+body:
+  - type: input
+    id: section
+    attributes: { label: Section, placeholder: "for example 4, Reading" }
+  - type: textarea
+    id: problem
+    attributes: { label: What is wrong or missing }
+    validations: { required: true }
+  - type: textarea
+    id: source
+    attributes: { label: Source or measurement, description: "A public standard, a manual, or what you measured." }

@@ -1,0 +1,19 @@
+name: Device report
+description: You tried a console, interface or program. Tell us what it did.
+labels: [device]
+body:
+  - type: input
+    id: device
+    attributes: { label: Device and firmware or version, placeholder: "Maker, model, firmware" }
+    validations: { required: true }
+  - type: dropdown
+    id: direction
+    attributes: { label: Direction, options: ["It sends, we receive", "We send, it receives", "Both"] }
+    validations: { required: true }
+  - type: textarea
+    id: result
+    attributes: { label: What happened, description: "What you expected, what you heard or saw, for how long." }
+    validations: { required: true }
+  - type: textarea
+    id: sdp
+    attributes: { label: Stream description (SDP), description: "Please remove private network addresses and names first.", render: text }
