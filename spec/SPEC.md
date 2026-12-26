@@ -1,12 +1,12 @@
-# Tonwire, draft 0.1
+# Tonewire, draft 0.1
 
-26 December 2026. **Draft: every rule may still change.** Copyright 2026 The Tonwire authors, licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+26 December 2026. **Draft: every rule may still change.** Copyright 2026 The Tonewire authors, licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 
 MUST, SHOULD and MAY are used as in RFC 2119. Each rule says why it exists. *(untested)* means this project has not yet tried it on real devices. *(secondary)* means it was taken from public guides, not from the text of AES67 itself.
 
 ## 1. Scope
 
-Tonwire is a **profile and a set of tests on top of AES67**, not a new audio format. AES67 describes how audio travels. It leaves open how devices find each other, what they do with faulty announcements, what they tell the user, and how phones take part. This document fills those gaps.
+Tonewire is a **profile and a set of tests on top of AES67**, not a new audio format. AES67 describes how audio travels. It leaves open how devices find each other, what they do with faulty announcements, what they tell the user, and how phones take part. This document fills those gaps.
 
 It does not implement or describe Dante's native protocol.
 

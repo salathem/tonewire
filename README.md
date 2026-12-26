@@ -1,8 +1,8 @@
-# Tonwire
+# Tonewire
 
 Clear, testable rules for live audio over a normal network, built on AES67.
 
-It is **not a new audio format**. AES67 already describes how audio travels, and many consoles and interfaces speak it. Tonwire covers what AES67 leaves open: finding streams, reading faulty announcements, telling the user what is wrong, phones on stage, and protecting ears.
+It is **not a new audio format**. AES67 already describes how audio travels, and many consoles and interfaces speak it. Tonewire covers what AES67 leaves open: finding streams, reading faulty announcements, telling the user what is wrong, phones on stage, and protecting ears.
 
 **Status: draft 0.1.** Nothing is final and no product can claim conformance.
 
@@ -17,7 +17,7 @@ It is **not a new audio format**. AES67 already describes how audio travels, and
 
 ## Do we need this?
 
-Fair question. [IPMX](https://ipmx.io) is a larger, certified framework for professional AV and builds on the same audio format. If you make broadcast equipment, start there. Tonwire is meant for bands, event crews, small studios and the people who write software for them: short enough to read in one evening, with test cases anyone can run.
+Fair question. [IPMX](https://ipmx.io) is a larger, certified framework for professional AV and builds on the same audio format. If you make broadcast equipment, start there. Tonewire is meant for bands, event crews, small studios and the people who write software for them: short enough to read in one evening, with test cases anyone can run.
 
 ## Related work
 

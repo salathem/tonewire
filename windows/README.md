@@ -1,4 +1,4 @@
-# Tonwire for Windows
+# Tonewire for Windows
 
 **There is no code here yet.** This page describes the plan.
 

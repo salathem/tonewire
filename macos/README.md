@@ -1,4 +1,4 @@
-# Tonwire for macOS
+# Tonewire for macOS
 
 **There is no code here yet.** This page describes the plan.
 
@@ -8,9 +8,9 @@ A small app with a sound card on the network, for every audio program on the Mac
 
 | Folder | Content |
 |---|---|
-| `Sources/TonwireCore` | Packets, announcements, clock estimation. Swift, no Apple frameworks |
-| `Sources/TonwireNet` | Sockets: receive, send, find |
-| `Sources/TonwireAudio` | Buffers and resampling between network and sound card |
+| `Sources/TonewireCore` | Packets, announcements, clock estimation. Swift, no Apple frameworks |
+| `Sources/TonewireNet` | Sockets: receive, send, find |
+| `Sources/TonewireAudio` | Buffers and resampling between network and sound card |
 | `Driver` | The sound card (AudioServerPlugIn, C) |
 | `App` | The window (SwiftUI) |
 | `Installer` | Signed and notarized package |
