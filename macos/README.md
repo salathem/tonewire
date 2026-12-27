@@ -1,6 +1,6 @@
 # Tonewire for macOS
 
-**There is no app yet.** This page describes the plan. The code will live in its own project, `tonewire-macos`. So far it holds `TonewireCore` (packets, announcements, several streams on one timeline), `TonewireNet` (finding, receiving and sending streams) and `TonewireAudio` (the buffer between the network and a sound card, in both directions). It sends class F only. It has only been tested inside one computer, and never with a real sound card.
+**There is no app yet.** This page describes the plan. The code will live in its own project, `tonewire-macos`. So far it holds `TonewireCore` (packets, announcements, several streams on one timeline), `TonewireNet` (finding, receiving and sending streams) and `TonewireAudio` (the buffer between the network and a sound card, in both directions). It sends class S when it hears a network clock, and class F otherwise. The app will have one page for the setup and one light that says whether the sound goes out, with 2 to 64 channels. All of this has only been tested inside one computer, never with a real sound card or a real network clock.
 
 A small app with a sound card on the network, for every audio program on the Mac.
 
