@@ -1,8 +1,8 @@
 # Tonewire for Windows
 
-**There is no code here yet.** This page describes the plan.
+**There is no code here.** It will live in its own project, `tonewire-windows`, and is not uploaded yet.
 
-A small app with an ASIO driver, so that recording and livestream programs can use streams from the network.
+A small app with an ASIO driver, so that recording and livestream programs can use streams from the network. It receives and sends, with 2 to 64 channels. Sending is off until somebody turns it on. So far it has only been tested inside one computer, not on a real network and not with a console.
 
 ## Planned layout
 
@@ -17,7 +17,7 @@ A small app with an ASIO driver, so that recording and livestream programs can u
 
 ## Where the code comes from
 
-A private receiver by the same author exists: C++17, Windows system libraries only, with a thin ASIO driver. It receives streams today and does not send for daily use yet. Before it moves here it needs English names and comments, shorter lines, no private data, and a comparison with the open projects that were tried out during its development.
+It grew out of a private receiver by the same author: C++17, Windows system libraries only, with a thin ASIO driver. Before it is uploaded it needs the license lines, English texts and test scripts, shorter lines, no private data, and a comparison with the open projects that were tried out during its development.
 
 ## Open points
 
