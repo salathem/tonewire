@@ -4,7 +4,7 @@ None conforms to a released version, because there is none yet.
 
 | Implementation | Platform | State |
 |---|---|---|
-| Mixer app by salathe | macOS | Sends class F, receives. In testing |
+| Mixer app by salathe | macOS | Sends class F, or class S by following a stream. Receives. In testing |
 | Receiver by salathe | Windows | Receives. In testing |
 
 ## What was tested
@@ -15,6 +15,13 @@ None conforms to a released version, because there is none yet.
 | 26 December 2026 | Same setup, 100 ms buffer, 13:20 to 15:02 | 6,163,181 packets, 4,736 lost, 601 late |
 | 26 December 2026 | Same setup, Windows network throttling (`NetworkThrottlingIndex`) switched off and PC restarted, 20 ms buffer, 15:14 to 16:02, playback through the ASIO driver | 2,889,532 packets, none lost, none late. Lowest buffer level read: 3.2 ms (read every 3 s until 15:45) |
 
-One PC, one home network. The effect of the setting and of the restart were not tested separately. Dropouts at the output device were not counted.
+| 27 December 2026 | Console to macOS app over a switch, 2 channels, 15 s | 15,003 packets, none lost |
+| 27 December 2026 | Console to Windows receiver, 20 ms buffer, two hours | 7,203,861 packets, 7 lost, no interruption |
+| 27 December 2026 | macOS app to console, class F, 2 channels | Plays when connected by hand. Buffer grows by 16 ppm |
+| 27 December 2026 | macOS app to console, class S by following a stream, 2 channels | Listed by itself. Buffer steady for 110 minutes |
 
-Not tested: any mixing console, any Dante or RAVENNA device, any network clock.
+The console is described in [docs/devices](docs/devices/README.md).
+
+The tests of 26 December: one PC, one home network. The effect of the setting and of the restart were not tested separately. Dropouts at the output device were not counted.
+
+Not tested: any Dante or RAVENNA device, following PTP directly, more than 2 channels, four hours without a dropout.

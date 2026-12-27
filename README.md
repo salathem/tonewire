@@ -4,14 +4,14 @@ Clear, testable rules for live audio over a normal network, built on AES67.
 
 It is **not a new audio format**. AES67 already describes how audio travels, and many consoles and interfaces speak it. Tonewire covers what AES67 leaves open: finding streams, reading faulty announcements, telling the user what is wrong, phones on stage, and protecting ears.
 
-**Status: draft 0.1.** Nothing is final and no product can claim conformance.
+**Status: draft 0.2.** Nothing is final and no product can claim conformance.
 
 | Folder | Content | State |
 |---|---|---|
-| [spec](spec/SPEC.md) | The rules, the [tests](spec/tests/README.md) and [examples](spec/examples) | Draft 0.1 |
+| [spec](spec/SPEC.md) | The rules, the [tests](spec/tests/README.md) and [examples](spec/examples) | Draft 0.2 |
 | [macos](macos/README.md) | Small app with a sound card driver for the Mac | In development. The parts below the app exist, the app and the driver do not |
-| [windows](windows/README.md) | Small app with an ASIO driver for Windows | Planned, no code yet |
-| [docs](docs/architecture.md) | How the parts fit together | Draft |
+| [windows](windows/README.md) | Small app with an ASIO driver for Windows | In development, no code here yet |
+| [docs](docs/architecture.md) | How the parts fit together, and [what real devices do](docs/devices/README.md) | Draft |
 
 [Who implements it and what was tested](IMPLEMENTATIONS.md) · [How to contribute](CONTRIBUTING.md) · [Changes](CHANGELOG.md)
 
@@ -29,7 +29,7 @@ You may not need anything new. These free projects already exist (December 2026,
 
 ## Trademarks
 
-Dante is a trademark of Audinate. ASIO is a registered trademark of Steinberg Media Technologies GmbH. This project is not made, endorsed or certified by Audinate, Steinberg, the AES or any manufacturer.
+Dante is a trademark of Audinate. ASIO is a registered trademark of Steinberg Media Technologies GmbH. Names of devices and makers belong to their owners and are used only to say what was tested. This project is not made, endorsed or certified by Audinate, Steinberg, the AES or any manufacturer.
 
 ## License
 

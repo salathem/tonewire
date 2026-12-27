@@ -28,5 +28,5 @@ The macOS app and the Windows app share **no code**, only the rules and the test
 - The real-time path takes no locks, allocates no memory and calls nothing that can wait.
 - Everything that comes from the network is untrusted.
 - Parts that only calculate (packets, announcements, clock) use no operating system features, so they can be tested anywhere.
-- Sending never starts by itself, not even after a restart.
+- Sending starts by itself only for a stream where the user has chosen that. Nothing else starts with it.
 - No dependency without a reason, and none under a copyleft license.

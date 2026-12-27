@@ -31,3 +31,16 @@ Use independent tools where they exist: [SDPoker](https://github.com/AMWA-TV/sdp
 | **Ears** | | |
 | 19 | Start, stop, reconnect at full level | Always a fade, never above the limit |
 | 20 | Headphones unplugged on a phone | Silence until the user confirms |
+| **Network clock** | | |
+| 21 | Two announcements in the same address range name different clocks | The talker names only the one it follows |
+| 22 | An incomplete clock name in an announcement | Never passed on |
+| 23 | The clock comes after the stream has started, goes, and comes back with another time | No click, and the description changes as in section 4 |
+| 24 | Two clocks in the domain, the worse one is louder and later | The better one is followed |
+| 25 | PTPv1, another domain, damaged messages | Ignored |
+| 26 | Any of the above, recorded on the network for 10 minutes | The software has never sent a PTP message |
+| **Many channels** | | |
+| 27 | 16, 32 and 64 channels | Every channel in the right stream and place, the same timestamps in all streams |
+| **Nobody is there** | | |
+| 28 | Start without a cable, then a temporary address, then the right one, then the clock, then the console | Sends without any action, and takes the clock |
+| 29 | The address is in use, and free later | Silent as long as it is in use, starts by itself after listening again |
+| 30 | A stream starts by itself while other outputs were open the last time | The other outputs stay silent until somebody turns them on |
