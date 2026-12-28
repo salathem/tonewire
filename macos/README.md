@@ -1,6 +1,6 @@
 # Tonewire for macOS
 
-**There is no app yet.** This page describes the plan. The code will live in its own project, `tonewire-macos`. So far it holds `TonewireCore` (packets, announcements, several streams on one timeline), `TonewireNet` (finding, receiving and sending streams) and `TonewireAudio` (the buffer between the network and a sound card, in both directions). It sends class S when it hears a network clock, and class F otherwise. The app will have one page for the setup and one light that says whether the sound goes out, with 2 to 64 channels. All of this has only been tested inside one computer, never with a real sound card or a real network clock.
+**An early version exists, without a download.** The code lives in its own project, `tonewire-macos`: the app, the sound card and the library below them. It only sends so far. So far it holds `TonewireCore` (packets, announcements, several streams on one timeline), `TonewireNet` (finding, receiving and sending streams) and `TonewireAudio` (the buffer between the network and a sound card, in both directions). It sends class S when it hears a network clock, and class F otherwise. The app has one page for the setup and one light that says whether the sound goes out, with 2, 4 or 8 channels. All of this has only been tested inside one computer, never with a real network clock.
 
 A small app with a sound card on the network, for every audio program on the Mac.
 
@@ -13,7 +13,6 @@ A small app with a sound card on the network, for every audio program on the Mac
 | `Sources/TonewireAudio` | Buffers and resampling between network and sound card |
 | `Driver` | The sound card (AudioServerPlugIn, C) |
 | `App` | The window (SwiftUI) |
-| `Installer` | Signed and notarized package |
 | `Tests` | One test per case in [the test list](../spec/tests/README.md) that a computer can check |
 
 ## Where the code comes from
