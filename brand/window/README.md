@@ -2,7 +2,7 @@
 
 Both programs look the same: the same places, widths, heights, spaces, colors and words. **All sizes below count on every system.** A point is one point on the Mac and one device-independent pixel (1/96 inch) on Windows, so the window has the same size in both.
 
-Only the style is that of the system: on Windows the modern one of Windows 11, with Segoe UI Variable, its buttons, menus, slider and rounded corners, on the Mac that of macOS. If a word gets wider in another font, it is shortened. Nothing moves because of it.
+Only the style is that of the system: on Windows the modern one of Windows 11, with Segoe UI Variable, its buttons, menus, slider and rounded corners, on the Mac that of macOS. If a word gets wider in another font, it is shortened. Nothing moves because of it. If a screen has very small points, everything may be larger in the same proportion.
 
 The pictures in this folder are sketches with German words. Those in `macos` are drawn by the program for macOS itself, with invented streams, on 28 December 2026.
 
@@ -47,7 +47,7 @@ It lies as a bar above its channels, 18 high, 3 less wide than they are, corners
 | 6 and more | Also three dots at the end |
 
 - A problem makes the bar orange, with a warning sign instead of the tick. The reason stands in orange in place of the second line of numbers, shortened, so nothing moves. A click on the light, the title or the reason shows the whole sentence and what to do.
-- The pointer over a bar shows the whole name. A click anywhere on it opens the details: whole name, address, state in words, latency (also to change it), smallest reserve, late, lost, "Copy description" for our own streams, "Remove" for others.
+- The pointer over a bar shows the whole name. A stream that arrives but is silent stays green. A click anywhere on it opens the details, and a click elsewhere closes them: whole name, address, state in words, latency (also to change it), smallest reserve, late, lost, "Copy description" for our own streams, "Remove" for others.
 - The first free inputs next to each other carry a dashed bar with a plus: "Add a stream …". With 3 to 6 places it says "Stream …", with fewer only the plus. If nothing is free, it is missing.
 
 ## Numbers
