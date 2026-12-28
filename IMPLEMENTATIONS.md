@@ -28,6 +28,7 @@ None conforms to a released version, because there is none yet.
 | 28 December 2026 | The same two, disturbed on purpose. Everything came back by itself, in both directions | The Mac changes from 8 to 2 channels and back: sound again about 13 seconds after the last packet, both times. Network cable of the PC out and in again: about 5 seconds after the port was ready. PC restarted: 21 seconds after somebody had logged in |
 | 28 December 2026 | Tonewire for macOS 0.2.0 receives Tonewire for Windows 2.2.0, home network, class F, 8 channels, into Ableton Live | Heard on the Mac. The adapter of the Mac failed five times (loose contact): it sent again 0.2 to 0.4 seconds after it had an address |
 | 28 December 2026 | The Mac moves to another network adapter with another address. Group, name and session number stay the same | The PC plays on by itself and remembers the new origin |
+| 28 December 2026 | Tonewire for macOS 0.2.0 and Tonewire for Windows 2.2.0 to each other, home network, class F, 8 channels each way, 42 minutes, while the Mac was compiling. Counted on the PC, latency 20 ms | None lost, none late, no interruption. No gap in the stream of the PC either, seen from the Mac |
 
 The console is described in [docs/devices](docs/devices/README.md).
 
