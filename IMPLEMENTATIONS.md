@@ -7,7 +7,7 @@ None conforms to a released version, because there is none yet.
 | Mixer app by salathe | macOS | Sends class F, or class S by following a stream. Receives. In testing |
 | Receiver by salathe | Windows | Receives. In testing |
 | Tonewire for macOS 0.2.0 | macOS | Sends, class S or F, and receives, 2 to 64 channels. Not published. In testing |
-| Tonewire for Windows 2.4.0 | Windows | Sends and receives, 2 to 64 channels. Being prepared for publication |
+| [Tonewire for Windows 2.5.0](https://github.com/salathem/tonewire-windows) | Windows | Sends and receives, 2 to 64 channels. Published, early version |
 
 ## What was tested
 
