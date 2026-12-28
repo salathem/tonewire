@@ -6,6 +6,7 @@ None conforms to a released version, because there is none yet.
 |---|---|---|
 | Mixer app by salathe | macOS | Sends class F, or class S by following a stream. Receives. In testing |
 | Receiver by salathe | Windows | Receives. In testing |
+| Tonewire for Windows 2.0.0 | Windows | Sends and receives. Not published. In testing |
 
 ## What was tested
 
@@ -19,6 +20,7 @@ None conforms to a released version, because there is none yet.
 | 27 December 2026 | Console to Windows receiver, 20 ms buffer, two hours | 7,203,861 packets, 7 lost, no interruption |
 | 27 December 2026 | macOS app to console, class F, 2 channels | Plays when connected by hand. Buffer grows by 16 ppm |
 | 27 December 2026 | macOS app to console, class S by following a stream, 2 channels | Listed by itself. Buffer steady for 110 minutes |
+| 28 December 2026 | Tonewire for Windows 2.0.0 to a Mac that only counts, home network, class F, 2 channels, silence, 60 s | 60,006 packets, none lost, none late or twice. Longest pause 7.3 ms. Listed by its name. DSCP was 0, not 34 |
 
 The console is described in [docs/devices](docs/devices/README.md).
 
