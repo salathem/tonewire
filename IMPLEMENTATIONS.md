@@ -6,7 +6,7 @@ None conforms to a released version, because there is none yet.
 |---|---|---|
 | Mixer app by salathe | macOS | Sends class F, or class S by following a stream. Receives. In testing |
 | Receiver by salathe | Windows | Receives. In testing |
-| Tonewire for macOS 0.1.0 | macOS | Sends, class S or F, 2 to 8 channels. Not published. In testing |
+| Tonewire for macOS 0.2.0 | macOS | Sends, class S or F, and receives, 2 to 64 channels. Not published. In testing |
 | Tonewire for Windows 2.0.0 | Windows | Sends and receives. Not published. In testing |
 
 ## What was tested
@@ -26,6 +26,8 @@ None conforms to a released version, because there is none yet.
 | 28 December 2026 | The same stream, counted on the PC that receives, over about 50 minutes | 3,016,039 packets, 54 lost within two minutes (11:45 to 11:47), none late, no interruption. Both computers were busy with builds and tests. Where they were lost is not known |
 | 28 December 2026 | Tonewire for macOS 0.1.0 and Tonewire for Windows 2.1.1 to each other at the same time, home network, class F, 8 channels each. A different tone on every channel, measured in the network on the Mac | 284,999 packets each way in 285 seconds, none lost. Every tone on its own channel, at the right level. In the driver on the PC: 323,012 packets, none lost, none late, at least 9.1 ms in reserve with a latency of 20 ms |
 | 28 December 2026 | The same two, disturbed on purpose. Everything came back by itself, in both directions | The Mac changes from 8 to 2 channels and back: sound again about 13 seconds after the last packet, both times. Network cable of the PC out and in again: about 5 seconds after the port was ready. PC restarted: 21 seconds after somebody had logged in |
+| 28 December 2026 | Tonewire for macOS 0.2.0 receives Tonewire for Windows 2.2.0, home network, class F, 8 channels, into Ableton Live | Heard on the Mac. The adapter of the Mac failed five times (loose contact): it sent again 0.2 to 0.4 seconds after it had an address |
+| 28 December 2026 | The Mac moves to another network adapter with another address. Group, name and session number stay the same | The PC plays on by itself and remembers the new origin |
 
 The console is described in [docs/devices](docs/devices/README.md).
 
