@@ -24,9 +24,10 @@ None conforms to a released version, because there is none yet.
 | 28 December 2026 | Tonewire for Windows 2.0.0 to a Mac that only counts, home network, class F, 2 channels, silence, 60 s | 60,006 packets, none lost, none late or twice. Longest pause 7.3 ms. Listed by its name. DSCP was 0, not 34 |
 | 28 December 2026 | Tonewire for macOS 0.1.0 to Tonewire for Windows 2.0.1, home network, class F, 2 channels, music. Counted for 10 minutes on the Mac that sends | 600,003 packets, none lost. Longest pause 5.7 ms, while the Mac was also compiling. Sounds clean on the PC |
 | 28 December 2026 | The same stream, counted on the PC that receives, over about 50 minutes | 3,016,039 packets, 54 lost within two minutes (11:45 to 11:47), none late, no interruption. Both computers were busy with builds and tests. Where they were lost is not known |
+| 28 December 2026 | Tonewire for macOS 0.1.0 and Tonewire for Windows 2.1.1 to each other at the same time, home network, class F, 8 channels each. A different tone on every channel, measured in the network on the Mac | 284,999 packets each way in 285 seconds, none lost. Every tone on its own channel, at the right level |
 
 The console is described in [docs/devices](docs/devices/README.md).
 
 The tests of 26 December: one PC, one home network. The effect of the setting and of the restart were not tested separately. Dropouts at the output device were not counted.
 
-Not tested: any Dante or RAVENNA device, following PTP directly, more than 2 channels, four hours without a dropout.
+Not tested: any Dante or RAVENNA device, following PTP directly, more than 8 channels, four hours without a dropout.
