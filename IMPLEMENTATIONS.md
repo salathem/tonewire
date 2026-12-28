@@ -6,7 +6,7 @@ None conforms to a released version, because there is none yet.
 |---|---|---|
 | Mixer app by salathe | macOS | Sends class F, or class S by following a stream. Receives. In testing |
 | Receiver by salathe | Windows | Receives. In testing |
-| Tonewire for macOS 0.2.0 | macOS | Sends, class S or F, and receives, 2 to 64 channels. Not published. In testing |
+| Tonewire for macOS 0.3.0 | macOS | Sends, class S or F, and receives, 2 to 64 channels. Not published. In testing |
 | [Tonewire for Windows 2.5.0](https://github.com/salathem/tonewire-windows) | Windows | Sends and receives, 2 to 64 channels. Published, early version |
 
 ## What was tested
@@ -28,6 +28,9 @@ None conforms to a released version, because there is none yet.
 | 28 December 2026 | Tonewire for macOS 0.2.0 receives Tonewire for Windows 2.2.0, home network, class F, 8 channels, into Ableton Live | Heard on the Mac. The adapter of the Mac failed five times (loose contact): it sent again 0.2 to 0.4 seconds after it had an address |
 | 28 December 2026 | The Mac moves to another network adapter with another address. Group, name and session number stay the same | The PC plays on by itself and remembers the new origin |
 | 28 December 2026 | Tonewire for macOS 0.2.0 and Tonewire for Windows 2.2.0 to each other, home network, class F, 8 channels each way, 42 minutes, while the Mac was compiling. Counted on the PC, latency 20 ms | None lost, none late, no interruption. No gap in the stream of the PC either, seen from the Mac |
+| 28 December 2026 | Tonewire for macOS 0.2.0 and Tonewire for Windows to each other, home network, class F, 8 channels each way, counted in the network on the Mac for 2 hours and 17 minutes | More than 10.7 million packets each way, none lost in between. Once the PC began its stream anew: 6.4 seconds of silence |
+| 28 December 2026 | Tonewire for macOS 0.3.0 follows the clock of a sound card with a Thunderbolt connection. Measured for 30 seconds against the clock of the Mac | The sound card runs about 19 ppm slower, our card 19.4, our stream 19.2. The PC follows our stream by itself: 19.1. No packet was lost when it changed |
+| 28 December 2026 | Network cable of the Mac out for 15 to 20 seconds, three times, address by DHCP | Sound back 5.4, 5.6 and 4.1 seconds after plugging in. macOS needs 3.8 to 4.9 seconds of that until it has its address. It knows the hardware address of the router at the same moment. The first time it took its address back after 3.5 seconds for another 2.6, and the sound stopped once more for 3.1 |
 
 The console is described in [docs/devices](docs/devices/README.md).
 
