@@ -57,6 +57,8 @@ It lies as a bar above its channels, 18 high, 3 less wide than they are, corners
 | Sending | Latency | How often it was stuck, packets left out |
 | Receiving | Latency, smallest reserve of all streams | Late, lost, of all streams together |
 
+As long as no program has ever played into the card, the second line of the left field says so instead: "Choose “Tonewire” as output".
+
 "Stuck" counts how often the talker was more than 5 ms late, "left out" the packets of all streams together.
 
 A value other than zero for stuck, left out, late or lost is orange until somebody has looked at the details.
@@ -81,7 +83,7 @@ With up to 8 channels the window is 428 × 292, with 64 it is 764 × 599. The li
 
 ## Listening to a channel
 
-You hear it only as long as you press its headphones. The button is blue then, and the line below says which one it is. No output is chosen at the beginning.
+You hear it only as long as you press its headphones. The button is blue then, and the line below says which one it is: "You hear channel 3 (receiving)" or "(sending)". No output is chosen at the beginning.
 
 ## Clicking
 
