@@ -1,6 +1,10 @@
 # The window
 
-Both programs look the same: the same places, sizes, colors and words. Fonts and controls are those of the system. The pictures are sketches with German words, not screenshots.
+Both programs look the same: the same places, widths, heights, spaces, colors and words. **All sizes below count on every system.** A point is one point on the Mac and one device-independent pixel (1/96 inch) on Windows, so the window has the same size in both.
+
+Only the style is that of the system: on Windows the modern one of Windows 11, with Segoe UI Variable, its buttons, menus, slider and rounded corners, on the Mac that of macOS. If a word gets wider in another font, it is shortened. Nothing moves because of it.
+
+The pictures are sketches with German words, not screenshots.
 
 | Picture | Shows |
 |---|---|
