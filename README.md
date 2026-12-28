@@ -9,7 +9,7 @@ It is **not a new audio format**. AES67 already describes how audio travels, and
 | Folder | Content | State |
 |---|---|---|
 | [spec](spec/SPEC.md) | The rules, the [tests](spec/tests/README.md) and [examples](spec/examples) | Draft 0.2 |
-| [macos](macos/README.md) | Small app with a sound card driver for the Mac | Runs on one Mac. Its own project, not public yet |
+| [macos](macos/README.md) | Small app with a sound card driver for the Mac | Early version, in [its own project](https://github.com/salathem/tonewire-macos) with an installer |
 | [windows](windows/README.md) | Small app with an ASIO driver for Windows | Early version, in [its own project](https://github.com/salathem/tonewire-windows) with an installer |
 | [brand](brand/README.md) | The icon, and [how the window looks](brand/window/README.md) on every system | In use |
 | [docs](docs/architecture.md) | How the parts fit together, and [what real devices do](docs/devices/README.md) | Draft |
