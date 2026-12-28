@@ -7,7 +7,7 @@ None conforms to a released version, because there is none yet.
 | Mixer app by salathe | macOS | Sends class F, or class S by following a stream. Receives. In testing |
 | Receiver by salathe | Windows | Receives. In testing |
 | Tonewire for macOS 0.2.0 | macOS | Sends, class S or F, and receives, 2 to 64 channels. Not published. In testing |
-| Tonewire for Windows 2.0.0 | Windows | Sends and receives. Not published. In testing |
+| Tonewire for Windows 2.4.0 | Windows | Sends and receives, 2 to 64 channels. Being prepared for publication |
 
 ## What was tested
 
@@ -16,7 +16,6 @@ None conforms to a released version, because there is none yet.
 | 26 December 2026 | macOS app to Windows receiver over cable, 2 channels, L24, 48 kHz, class F | 829,964 packets, 27 lost |
 | 26 December 2026 | Same setup, 100 ms buffer, 13:20 to 15:02 | 6,163,181 packets, 4,736 lost, 601 late |
 | 26 December 2026 | Same setup, Windows network throttling (`NetworkThrottlingIndex`) switched off and PC restarted, 20 ms buffer, 15:14 to 16:02, playback through the ASIO driver | 2,889,532 packets, none lost, none late. Lowest buffer level read: 3.2 ms (read every 3 s until 15:45) |
-
 | 27 December 2026 | Console to macOS app over a switch, 2 channels, 15 s | 15,003 packets, none lost |
 | 27 December 2026 | Console to Windows receiver, 20 ms buffer, two hours | 7,203,861 packets, 7 lost, no interruption |
 | 27 December 2026 | macOS app to console, class F, 2 channels | Plays when connected by hand. Buffer grows by 16 ppm |

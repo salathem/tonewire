@@ -4,13 +4,14 @@ Clear, testable rules for live audio over a normal network, built on AES67.
 
 It is **not a new audio format**. AES67 already describes how audio travels, and many consoles and interfaces speak it. Tonewire covers what AES67 leaves open: finding streams, reading faulty announcements, telling the user what is wrong, phones on stage, and protecting ears.
 
-**Status: draft 0.2.** Nothing is final and no product can claim conformance.
+**Status: draft 0.2.** Nothing is final and no product can claim conformance. We have not read the text of AES67 itself, which is sold by the AES. The rules rest on public documents and on [what was measured](IMPLEMENTATIONS.md): so far between one Mac and one PC, and with one mixing console.
 
 | Folder | Content | State |
 |---|---|---|
 | [spec](spec/SPEC.md) | The rules, the [tests](spec/tests/README.md) and [examples](spec/examples) | Draft 0.2 |
-| [macos](macos/README.md) | Small app with a sound card driver for the Mac | In development. The parts below the app exist, the app and the driver do not |
-| [windows](windows/README.md) | Small app with an ASIO driver for Windows | In development, no code here yet |
+| [macos](macos/README.md) | Small app with a sound card driver for the Mac | Runs on one Mac. Its own project, not public yet |
+| [windows](windows/README.md) | Small app with an ASIO driver for Windows | Runs on one PC. Its own project, being prepared for publication |
+| [brand](brand/README.md) | The icon, and [how the window looks](brand/window/README.md) on every system | In use |
 | [docs](docs/architecture.md) | How the parts fit together, and [what real devices do](docs/devices/README.md) | Draft |
 
 [Who implements it and what was tested](IMPLEMENTATIONS.md) · [How to contribute](CONTRIBUTING.md) · [Changes](CHANGELOG.md)

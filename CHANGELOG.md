@@ -2,7 +2,7 @@
 
 ## 0.2, draft, December 2026
 
-After the first day with a real mixing console. Not released.
+After the first day with a real mixing console. The project is public since 28 December 2026.
 
 - New: starting without anyone there, in any order (section 3).
 - New: more than 8 channels (section 2).
