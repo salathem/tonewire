@@ -14,8 +14,9 @@ The pictures are sketches with German words, not screenshots.
 
 ## Order
 
-1. **Two fields next to each other, built exactly alike:** sending on the left, receiving on the right. If a program only receives, the left field stays, pale and with the reason.
+1. **Two fields next to each other, built exactly alike:** sending on the left, receiving on the right. If sending is off, the left field stays, pale, says "Sending is off", and has a dashed bar "Turn on sending …" above its channels. It is turned off in the details of the own stream and in the settings.
 2. **In each field, from top to bottom:** light and title, two lines of numbers, the channels.
+   The light: green, it runs, also if nothing plays or if it follows its own clock. Yellow, it starts or looks for something and nobody has to do anything. Orange, somebody has to do something. Gray, it is off.
 3. **Below both:** the output for listening with its volume, then the clock (or what somebody is listening to) and the button for the settings.
 
 ## A channel
@@ -45,7 +46,7 @@ It lies as a bar above its channels, 18 high, 3 less wide than they are, corners
 | 4 or 5 | A tick and the name, 10.5 points |
 | 6 and more | Also three dots at the end |
 
-- A problem makes the bar orange, with a warning sign instead of the tick. The reason stands below the numbers of the field.
+- A problem makes the bar orange, with a warning sign instead of the tick. The reason stands in orange in place of the second line of numbers, shortened, so nothing moves. A click on the light, the title or the reason shows the whole sentence and what to do.
 - The pointer over a bar shows the whole name. A click anywhere on it opens the details: whole name, address, state in words, latency (also to change it), smallest reserve, late, lost, "Copy description" for our own streams, "Remove" for others.
 - The first free inputs next to each other carry a dashed bar with a plus: "Add a stream …". With 3 to 6 places it says "Stream …", with fewer only the plus. If nothing is free, it is missing.
 
@@ -55,6 +56,8 @@ It lies as a bar above its channels, 18 high, 3 less wide than they are, corners
 |---|---|---|
 | Sending | Latency | How often it was stuck, packets left out |
 | Receiving | Latency, smallest reserve of all streams | Late, lost, of all streams together |
+
+"Stuck" counts how often the talker was more than 5 ms late, "left out" the packets of all streams together.
 
 A value other than zero for stuck, left out, late or lost is orange until somebody has looked at the details.
 
@@ -70,7 +73,11 @@ The window has a margin of 16, a field 12, and 12 lie between both fields. Corne
 | Bar, button | `#ededed` | `#3d3d3d` |
 | Quiet text | `#737373` | `#9e9e9e` |
 
-Green `#40bf61`, yellow `#ffcc33`, red `#f24d40`, orange `#f58f1f`, blue `#0a73f2`.
+Green `#40bf61`, yellow `#ffcc33`, red `#f24d40`, orange `#f58f1f`, blue `#0a73f2`. Blue words and dashed bars in the dark: `#4a9bff`.
+
+## Size
+
+With up to 8 channels the window is 428 × 292, with 64 it is 764 × 599. The list of outputs is 119 wide, from 16 channels on 192. The settings open in the same window, 428 wide.
 
 ## Listening to a channel
 
