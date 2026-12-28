@@ -4,7 +4,7 @@ Both programs look the same: the same places, widths, heights, spaces, colors an
 
 Only the style is that of the system: on Windows the modern one of Windows 11, with Segoe UI Variable, its buttons, menus, slider and rounded corners, on the Mac that of macOS. If a word gets wider in another font, it is shortened. Nothing moves because of it.
 
-The pictures are sketches with German words, not screenshots.
+The pictures in this folder are sketches with German words. Those in `macos` are drawn by the program for macOS itself, with invented streams, on 28 December 2026.
 
 | Picture | Shows |
 |---|---|
