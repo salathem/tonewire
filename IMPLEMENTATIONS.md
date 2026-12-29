@@ -6,8 +6,8 @@ None conforms to a released version, because there is none yet.
 |---|---|---|
 | Mixer app by salathe | macOS | Sends class F, or class S by following a stream. Receives. In testing |
 | Receiver by salathe | Windows | Receives. In testing |
-| [Tonewire for macOS 0.3.1](https://github.com/salathem/tonewire-macos) | macOS | Sends, class S or F, and receives, 2 to 64 channels. Published, early version |
-| [Tonewire for Windows 2.5.0](https://github.com/salathem/tonewire-windows) | Windows | Sends and receives, 2 to 64 channels. Published, early version |
+| [Tonewire for macOS 0.3.2](https://github.com/salathem/tonewire-macos) | macOS | Sends, class S or F, and receives, 2 to 64 channels. Published, early version |
+| [Tonewire for Windows 2.6.0](https://github.com/salathem/tonewire-windows) | Windows | Sends and receives, 2 to 64 channels. Published, early version |
 
 ## What was tested
 
@@ -31,9 +31,15 @@ None conforms to a released version, because there is none yet.
 | 28 December 2026 | Tonewire for macOS 0.2.0 and Tonewire for Windows to each other, home network, class F, 8 channels each way, counted in the network on the Mac for 2 hours and 17 minutes | More than 10.7 million packets each way, none lost in between. Once the PC began its stream anew: 6.4 seconds of silence |
 | 28 December 2026 | Tonewire for macOS 0.3.0 follows the clock of a sound card with a Thunderbolt connection. Measured for 30 seconds against the clock of the Mac | The sound card runs about 19 ppm slower, our card 19.4, our stream 19.2. The PC follows our stream by itself: 19.1. No packet was lost when it changed |
 | 28 December 2026 | Network cable of the Mac out for 15 to 20 seconds, three times, address by DHCP | Sound back 5.4, 5.6 and 4.1 seconds after plugging in. macOS needs 3.8 to 4.9 seconds of that until it has its address. It knows the hardware address of the router at the same moment. The first time it took its address back after 3.5 seconds for another 2.6, and the sound stopped once more for 3.1 |
+| 29 December 2026 | Tonewire for Windows 2.6.0 receives a console, 2 channels, for about an hour | 3.8 million packets, none lost. When the console was updated and started again, the sound came back by itself |
+| 29 December 2026 | Tonewire for macOS 0.3.1 to the same console, 2 channels, in a network with about 40 other streams | **At least four dropouts on the console, 0.5 to 8 seconds long.** No packet was lost. The console drops a stream that has not been announced for about 40 seconds, and with that many streams we announced only every 20 to 40 seconds |
+| 29 December 2026 | The same with Tonewire for macOS 0.3.2, which announces every 10 seconds again. 59 minutes, counted on another Mac in the same network | 3,553,201 packets, none lost, one 3.9 ms late. The console never dropped the stream and reported no dropout |
+| 29 December 2026 | Once before that, during tests with many other streams | The console reported an empty buffer for up to 4 seconds. It had not dropped the stream. The cause is not known |
+| 29 December 2026 | Tonewire for macOS 0.3.2, 16 channels in two streams, from a program for multitracks to the console, 45 seconds with sound | 89,999 packets, none lost. Every instrument on its own channel |
+| 29 December 2026 | Three Macs with Tonewire to the same console at once, 2, 16 and 16 channels, for 40 minutes. Measured 159 times | All streams stayed within 0.4 ms of the clock of the console. It reported no dropout. For two of the five streams its own buffer was about 4 ms longer than for the others, the cause is not known |
 
 The console is described in [docs/devices](docs/devices/README.md).
 
 The tests of 26 December: one PC, one home network. The effect of the setting and of the restart were not tested separately. Dropouts at the output device were not counted.
 
-Not tested: any Dante or RAVENNA device, following PTP directly, more than 8 channels, four hours without a dropout.
+Not tested: any Dante or RAVENNA device, more than 16 channels from one computer, sending from Windows to a console, four hours without a dropout.
