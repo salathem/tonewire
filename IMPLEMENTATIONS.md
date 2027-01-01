@@ -6,7 +6,7 @@ None conforms to a released version, because there is none yet.
 |---|---|---|
 | Mixer app by salathe | macOS | Sends class F, or class S by following a stream. Receives. In testing |
 | Receiver by salathe | Windows | Receives. In testing |
-| [Tonewire for macOS 0.3.2](https://github.com/salathem/tonewire-macos) | macOS | Sends, class S or F, and receives, 2 to 64 channels. Published, early version |
+| [Tonewire for macOS 0.3.3](https://github.com/salathem/tonewire-macos) | macOS | Sends, class S or F, and receives, 2 to 64 channels. Published, early version |
 | [Tonewire for Windows 2.6.0](https://github.com/salathem/tonewire-windows) | Windows | Sends and receives, 2 to 64 channels. Published, early version |
 
 ## What was tested
@@ -37,6 +37,8 @@ None conforms to a released version, because there is none yet.
 | 29 December 2026 | Once before that, during tests with many other streams | The console reported an empty buffer for up to 4 seconds. It had not dropped the stream. The cause is not known |
 | 29 December 2026 | Tonewire for macOS 0.3.2, 16 channels in two streams, from a program for multitracks to the console, 45 seconds with sound | 89,999 packets, none lost. Every instrument on its own channel |
 | 29 December 2026 | Three Macs with Tonewire to the same console at once, 2, 16 and 16 channels, for 40 minutes. Measured 159 times | All streams stayed within 0.4 ms of the clock of the console. It reported no dropout. For two of the five streams its own buffer was about 4 ms longer than for the others, the cause is not known |
+| 31 December 2026 | Tonewire for macOS 0.3.3 on two Macs that were already on. The console, which is also the way to the router, was switched on last. Until then one Mac had no link and the other only an address of its own (169.254) | Both sent again by themselves, 32 seconds after the link and 14 seconds after the address came, and followed the clock of the console about 17 seconds later. Nobody had to click |
+| 31 December 2026 | Tonewire for Windows 2.6.0 in the same test, after a fast startup of Windows | **No sound.** The PC got its address 5 minutes after the console. Then its USB network adapter passed no multicast at all, although Tonewire had joined the group. After unplugging the adapter once, the sound was there after 4 seconds, 20,152 packets, none lost. After full starts it always worked. Turning off fast startup avoids it |
 
 The console is described in [docs/devices](docs/devices/README.md).
 

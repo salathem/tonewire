@@ -2,7 +2,7 @@
 
 ## After 0.2, in progress
 
-- Announcements stay at 10 seconds also in a network with many streams (section 4). Before, all of them together had to stay near 4000 bit/s, and a console dropped streams because of that.
+- Announcements come every 9 to 11 seconds, also in a network with many streams (section 4). Before, all of them together had to stay near 4000 bit/s, and a console dropped streams because of that.
 - Measured with the console on 29 December: three Macs at once, 34 channels, and when it drops a stream. See [docs/devices](docs/devices/README.md).
 
 ## 0.2, draft, December 2026

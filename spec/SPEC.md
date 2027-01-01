@@ -80,7 +80,7 @@ A computer that feeds a console is often switched on by someone who never opens 
 
 - Every stream MUST be announced with SAP (RFC 2974) to 239.255.255.255, port 9875, with TTL 255. This address is common practice; RFC 2974 only asks for the highest address of the range in use.
 - The payload type field MUST be `application/sdp` followed by one zero byte.
-- Announcements SHOULD repeat every 10 seconds, plus or minus a random third. RFC 2974 asks for at least 300 seconds, but on stage nobody waits that long. With more than a hundred streams the interval MAY grow, so that all announcements together stay near 40,000 bit/s, but it SHOULD stay below 30 seconds. We first had 4000 bit/s here, like RFC 2974. With 40 streams that was one announcement in 20 to 40 seconds, and a console drops a stream after about 40 seconds without one *(one console)*.
+- Announcements SHOULD repeat every 10 seconds, plus or minus one at random. More randomness helps nobody: with a third, two lost in a row can already mean 40 seconds without one. RFC 2974 asks for at least 300 seconds, but on stage nobody waits that long. With more than a hundred streams the interval MAY grow, so that all announcements together stay near 40,000 bit/s, but it SHOULD stay below 30 seconds. We first had 4000 bit/s here, like RFC 2974. With 40 streams that was one announcement in 20 to 40 seconds, and a console drops a stream after about 40 seconds without one *(one console)*.
 - The message identifier hash MUST NOT be zero and MUST change whenever the description changes.
 - When a stream ends, the talker MUST send a deletion message containing the `o=` line. It SHOULD repeat it three times.
 
