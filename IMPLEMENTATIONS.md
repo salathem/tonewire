@@ -17,7 +17,7 @@ None conforms to a released version, because there is none yet.
 | 26 December 2026 | Same setup, 100 ms buffer, 13:20 to 15:02 | 6,163,181 packets, 4,736 lost, 601 late |
 | 26 December 2026 | Same setup, Windows network throttling (`NetworkThrottlingIndex`) switched off and PC restarted, 20 ms buffer, 15:14 to 16:02, playback through the ASIO driver | 2,889,532 packets, none lost, none late. Lowest buffer level read: 3.2 ms (read every 3 s until 15:45) |
 | 27 December 2026 | Console to macOS app over a switch, 2 channels, 15 s | 15,003 packets, none lost |
-| 27 December 2026 | Console to Windows receiver, 20 ms buffer, two hours | 7,203,861 packets, 7 lost, no interruption |
+| 27 December 2026 | Console to Windows receiver on a second PC, Windows 10, 20 ms buffer, two hours | 7,203,861 packets, 7 lost, no interruption |
 | 27 December 2026 | macOS app to console, class F, 2 channels | Plays when connected by hand. Buffer grows by 16 ppm |
 | 27 December 2026 | macOS app to console, class S by following a stream, 2 channels | Listed by itself. Buffer steady for 110 minutes |
 | 28 December 2026 | Tonewire for Windows 2.0.0 to a Mac that only counts, home network, class F, 2 channels, silence, 60 s | 60,006 packets, none lost, none late or twice. Longest pause 7.3 ms. Listed by its name. DSCP was 0, not 34 |
@@ -31,7 +31,7 @@ None conforms to a released version, because there is none yet.
 | 28 December 2026 | Tonewire for macOS 0.2.0 and Tonewire for Windows to each other, home network, class F, 8 channels each way, counted in the network on the Mac for 2 hours and 17 minutes | More than 10.7 million packets each way, none lost in between. Once the PC began its stream anew: 6.4 seconds of silence |
 | 28 December 2026 | Tonewire for macOS 0.3.0 follows the clock of a sound card with a Thunderbolt connection. Measured for 30 seconds against the clock of the Mac | The sound card runs about 19 ppm slower, our card 19.4, our stream 19.2. The PC follows our stream by itself: 19.1. No packet was lost when it changed |
 | 28 December 2026 | Network cable of the Mac out for 15 to 20 seconds, three times, address by DHCP | Sound back 5.4, 5.6 and 4.1 seconds after plugging in. macOS needs 3.8 to 4.9 seconds of that until it has its address. It knows the hardware address of the router at the same moment. The first time it took its address back after 3.5 seconds for another 2.6, and the sound stopped once more for 3.1 |
-| 29 December 2026 | Tonewire for Windows 2.6.0 receives a console, 2 channels, for about an hour | 3.8 million packets, none lost. When the console was updated and started again, the sound came back by itself |
+| 29 December 2026 | Tonewire for Windows 2.6.0 on the same PC with Windows 10 receives a console, 2 channels, for about an hour | 3.8 million packets, none lost. When the console was updated and started again, the sound came back by itself |
 | 29 December 2026 | Tonewire for macOS 0.3.1 to the same console, 2 channels, in a network with about 40 other streams | **At least four dropouts on the console, 0.5 to 8 seconds long.** No packet was lost. The console drops a stream that has not been announced for about 40 seconds, and with that many streams we announced only every 20 to 40 seconds |
 | 29 December 2026 | The same with Tonewire for macOS 0.3.2, which announces every 10 seconds again. 59 minutes, counted on another Mac in the same network | 3,553,201 packets, none lost, one 3.9 ms late. The console never dropped the stream and reported no dropout |
 | 29 December 2026 | Once before that, during tests with many other streams | The console reported an empty buffer for up to 4 seconds. It had not dropped the stream. The cause is not known |
@@ -43,6 +43,6 @@ None conforms to a released version, because there is none yet.
 
 The console is described in [docs/devices](docs/devices/README.md).
 
-The tests of 26 December: one PC, one home network. The effect of the setting and of the restart were not tested separately. Dropouts at the output device were not counted.
+The tests of 26 December: one PC with Windows 11, one home network. The effect of the setting and of the restart were not tested separately. Dropouts at the output device were not counted.
 
 Not tested: Tonewire for Windows 2.7.0 and 2.8.0 with a console (so far only inside one PC), any Dante or RAVENNA device, more than 16 channels from one computer, sending from Windows to a console, four hours without a dropout.
