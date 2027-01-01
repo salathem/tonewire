@@ -7,7 +7,7 @@ None conforms to a released version, because there is none yet.
 | Mixer app by salathe | macOS | Sends class F, or class S by following a stream. Receives. In testing |
 | Receiver by salathe | Windows | Receives. In testing |
 | [Tonewire for macOS 0.3.3](https://github.com/salathem/tonewire-macos) | macOS | Sends, class S or F, and receives, 2 to 64 channels. Published, early version |
-| [Tonewire for Windows 2.7.0](https://github.com/salathem/tonewire-windows) | Windows | Sends and receives, 2 to 64 channels. Published, early version |
+| [Tonewire for Windows 2.8.0](https://github.com/salathem/tonewire-windows) | Windows | Sends and receives, 2 to 64 channels. Published, early version |
 
 ## What was tested
 
@@ -45,4 +45,4 @@ The console is described in [docs/devices](docs/devices/README.md).
 
 The tests of 26 December: one PC, one home network. The effect of the setting and of the restart were not tested separately. Dropouts at the output device were not counted.
 
-Not tested: Tonewire for Windows 2.7.0 with a console (so far only inside one PC), any Dante or RAVENNA device, more than 16 channels from one computer, sending from Windows to a console, four hours without a dropout.
+Not tested: Tonewire for Windows 2.7.0 and 2.8.0 with a console (so far only inside one PC), any Dante or RAVENNA device, more than 16 channels from one computer, sending from Windows to a console, four hours without a dropout.
